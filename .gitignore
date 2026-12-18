@@ -1,0 +1,25 @@
+# Competition data
+documents/
+documents.zip
+data/
+train.csv
+test.csv
+sample_submission.csv
+
+# Generated outputs
+outputs/
+submission*.csv
+*.pkl
+*.joblib
+
+# Python
+__pycache__/
+.venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+__MACOSX/
